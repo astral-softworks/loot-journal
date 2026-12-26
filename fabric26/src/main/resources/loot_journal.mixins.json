@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.obscuria.loot_journal.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "MixinItemEntity"
+  ],
+  "client": [
+    "client.MixinClientPacketListener",
+    "client.MixinGuiItemRenderState",
+    "client.MixinGuiRenderer"
+  ]
+}
